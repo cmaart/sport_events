@@ -95,7 +95,10 @@ eigene JSON-Datei** mit Jahres-Suffix (`<slug>-2026.json`, `<slug>-2027.json`).
   vollständig vertieft (alle 20 mit Tiefenfeldern), dauert dessen Prüfung höchstens einen kurzen
   Durchgang; die übrige Zeit gehört der DTU-Lückenliste und anderen Neuanlagen. **Mindestziel pro
   Lauf: 8 neue, verifizierte Events** (bzw. Kandidaten mit Grund in den BACKLOG verschoben), solange
-  `node scripts/dtu-calendar-diff.mjs` noch MISSING-Einträge meldet.
+  `node scripts/dtu-calendar-diff.mjs` noch MISSING-Einträge meldet. Ist die DTU-Liste leer, gilt das
+  Ziel weiter: dann aus der Git-History-Lückenliste, ÖTRV, hdsports und den Radkalendern, oder
+  Tiefenfelder (Gebühr, Frist, Startzeit) bei mindestens 8 Nicht-Fokus-Events nachtragen.
+  Der ÖTRV-Absage-Scan gehört trotzdem in jeden Lauf.
 - **Reihenfolge pro Lauf:**
   0. `node scripts/dtu-calendar-diff.mjs` ausführen (≈ 1 Minute) und die MISSING-Liste notieren.
   1. **Fokus-Set vertiefen** (siehe Abschnitt „Fokus-Set" oben) — Tiefenfelder + Beschreibung für

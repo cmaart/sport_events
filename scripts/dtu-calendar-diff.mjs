@@ -34,7 +34,15 @@ const args = Object.fromEntries(
 const today = new Date().toISOString().slice(0, 10);
 const from = typeof args.from === 'string' ? args.from : today;
 
-const EXCLUDE = /sch[üu]ler|kinder|kids|jugend|schul|bambini|nachwuchs|indoor|hallen/i;
+// Kids/school/indoor races (incl. JTFO school finals) are out of scope per CLAUDE.md.
+const EXCLUDE = /sch[üu]ler|kinder|kids|jugend|schul|bambini|nachwuchs|indoor|hallen|\bJTFO\b/i;
+// Championship listings ("Köln Triathlon DM Mitteldistanz", "Die Finals …") come without a place and
+// duplicate the host race's own entry. A DM entry WITH a place is a normal race and stays in.
+const isChampionshipDuplicate = (e) => /\bDM\b|^Die Finals/.test(e.name) && !e.place.replace(/[\s,]/g, '');
+
+// Only seasons the site covers (SEASONS in src/lib/types.ts); later editions are reported separately.
+const typesSrc = fs.readFileSync(path.join(ROOT, 'src/lib/types.ts'), 'utf8');
+const LAST_SEASON = Math.max(...(typesSrc.match(/SEASONS = \[([^\]]+)\]/)?.[1] ?? '2027').split(',').map(Number));
 const STOP = new Set([
   'triathlon', 'duathlon', 'aquathlon', 'swimrun', 'swim', 'run', 'and', 'und', 'der', 'die', 'das',
   'des', 'dem', 'den', 'am', 'im', 'in', 'an', 'cross', 'crossduathlon', 'crosstriathlon', 'tri',
@@ -164,8 +172,10 @@ const repo = loadRepo();
 const missing = [];
 const matched = [];
 const excluded = [];
+const beyond = [];
 for (const e of future) {
-  if (EXCLUDE.test(e.name)) { excluded.push(e); continue; }
+  if (Number(e.date.slice(0, 4)) > LAST_SEASON) { beyond.push(e); continue; }
+  if (EXCLUDE.test(e.name) || isChampionshipDuplicate(e)) { excluded.push(e); continue; }
   const m = findMatch(e, repo);
   if (m) matched.push({ ...e, slug: m.slug });
   else missing.push(e);
@@ -178,7 +188,7 @@ for (const e of entries) years[e.date.slice(0, 4)] = (years[e.date.slice(0, 4)] 
 console.log(`DTU calendar: ${entries.length} entries scraped in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
 console.log(`Entries per year (last 4): ${Object.keys(years).sort().slice(-4).map((y) => `${y}=${years[y]}`).join(', ')}`);
 if (failed.length) console.log(`WARNING: ${failed.length} pages failed, results incomplete: ${failed.join(', ')}`);
-console.log(`From ${from}: ${future.length} entries, ${matched.length} matched, ${excluded.length} kids/indoor skipped, ${missing.length} MISSING\n`);
+console.log(`From ${from}: ${future.length} entries, ${matched.length} matched, ${excluded.length} kids/indoor/championship skipped, ${beyond.length} after season ${LAST_SEASON} ignored, ${missing.length} MISSING\n`);
 if (args.all) {
   console.log('MATCHED');
   for (const e of matched) console.log(`  ${e.date}  ${e.name}  →  ${e.slug}`);
