@@ -1,0 +1,24 @@
+{
+  "id": "hofheimer-triathlon-2027",
+  "name": "34. Hofheimer Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Mitteldistanz",
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-07-24",
+    "end": "2027-07-24",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Hofheim in Unterfranken",
+    "lat": 50.1458,
+    "lng": 10.5231,
+    "region": "Bayern"
+  },
+  "websiteUrl": "https://tria-hofheim.de/",
+  "description": "Der Tria TC Hofheim richtet den 34. Hofheimer Triathlon am Samstag, 24. Juli 2027 in den Haßbergen aus; Termin und Format stehen auf der Vereinsseite (Meldung vom 12. November 2026) und im DTU-Kalender. Die Besonderheit 2027: Neben Sprint- und Kurzdistanz wird zum Jahreswechsel wieder eine Mitteldistanz ausgeschrieben, die in den Jahren 2024 bis 2026 ausfiel. Geschwommen wird im Ellertshäuser See, der Rad- und der Laufteil führen nach Hofheim zum Sportgelände. Zum Vergleich: 2026 galten 700 m Schwimmen, 17 km Rad und 5 km Laufen für den Sprint sowie 1500 m, 39 km und 10 km für die Kurzdistanz. Für 2027 hat der Verein noch keine Strecken und keine Startgebühren veröffentlicht, die Genehmigungen bei BTV und DTU liefen im November 2026. Ob Neoprenanzüge erlaubt sind, entscheiden wie immer die Wettkampfrichter am Wettkampftag nach der Wassertemperatur. Dazu gibt es Staffelwettbewerbe für Dreierteams."
+}

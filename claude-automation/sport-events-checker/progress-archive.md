@@ -1525,3 +1525,9 @@ Fokus-Set 20/20 unverändert, alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 1
 Fokus-Set 20/20 unverändert (alle mit Tiefenfeldern, Script ohne Änderung). `dtu-calendar-diff.mjs`: 160 Einträge, 31 MISSING. 9 DE-Events als `-2027` angelegt bzw. aktualisiert (DTU-Detailseiten, bei Heidenheim und Biosphärentriathlon zusätzlich Veranstalterseite geprüft): Drachentriathlon Furth im Wald (bestehende geschätzte Datei auf 16.05. confirmed gehoben; Diff-Skript matcht sie wegen altem Datum nicht), Schluchsee, Würselen, Konstanz, Heidenheim (Anmeldung ab 06.12.2026), Powerman Alsdorf (EM), Biosphärentriathlon (Anmeldung offen seit 18.11.), Stackmann Altes Land, Iron Power Bauer Dranse (Koordinaten ungefähr). Gebühren/Fristen offen. Build grün (567 Seiten). Nicht erledigt: ironman.com, Aggregatoren, ÖTRV-Scan.
 
 ---
+
+## Lauf 2026-11-23 — DTU-Lückenliste: 8 Neuanlagen
+
+Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 176 Einträge, 21 MISSING. 8 DE-Events als `-2027` aus DTU-Detailseiten angelegt (Veranstalterseiten per HTTP 200 geprüft, Gebühren/Fristen offen): ENTEGA Swim&Run Darmstadt (23.01.), Bad Waldseer Lauffieber (08.05.), SCI Triathlon Schenefeld (05.06.; zweiter DTU-Eintrag 06.06. unklar), Kelheimer Inklusions-Triathlon (22.06.), TenneT Powertriathlon Trebgast (27.06.), Sassenberger Triathlon (01.08.), Covestro Triathlon Krefeld (22.08.), Harzflow (24.–25.07.). Noch MISSING: Frankfurter Nikolaus-Duathlon, Hannover 96 Young S&R, Coburg S&R, JTFO, Herrenkoog, Salzgitter (2 Termine), ENDURR, Saarland-Staffel, DM-Einträge, neuseenMAN (2028). Build grün (583 Seiten), Sitemap unverändert.
+
+---
