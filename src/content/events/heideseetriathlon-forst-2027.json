@@ -1,0 +1,35 @@
+{
+  "id": "heideseetriathlon-forst-2027",
+  "name": "37. Heideseetriathlon Forst",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-09",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Forst (Baden)",
+    "lat": 49.1727,
+    "lng": 8.5594,
+    "region": "Baden-Württemberg"
+  },
+  "websiteUrl": "https://www.tvforst-triathlon.de/",
+  "description": "Der Heideseetriathlon des TV Forst findet am 9. Mai 2027 zum 37. Mal in Forst bei Bruchsal statt. Der Termin steht im Veranstaltungskalender der Deutschen Triathlon Union, die Veranstalterseite war beim Abruf nicht erreichbar. Für Jedermann und Altersklassen ist eine Kurzstrecke mit 1,0 km Schwimmen, 32 km Rad und 7,5 km Laufen gemeldet, die DTU rechnet mit rund 350 Startern. Am selben Tag laufen Wertungen des DTU Jugend-Cups für die Altersklassen Junioren sowie Jugend A und B mit je etwa 100 Startern, die Sprintdistanz der Junioren umfasst 0,75 km Schwimmen, 17,6 km Rad und 5 km Laufen. Strecken und Teilnehmerzahlen sind Planwerte der DTU, Anmeldung, Gebühr und Ausschreibung stehen beim Veranstalter.",
+  "distanceKm": 40.5,
+  "distances": [
+    {
+      "name": "Jedermann / Altersklassen",
+      "km": 40.5,
+      "split": "1,0 km / 32 km / 7,5 km"
+    },
+    {
+      "name": "Junioren (Sprintdistanz)",
+      "km": 23.35,
+      "split": "0,75 km / 17,6 km / 5 km"
+    }
+  ],
+  "participantLimit": 350
+}
