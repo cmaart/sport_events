@@ -1,0 +1,30 @@
+{
+  "id": "sindelfinger-kreissparkassen-triathlon-2027",
+  "name": "Sindelfinger Kreissparkassen Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-09-12",
+    "end": "2027-09-12",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Sindelfingen",
+    "lat": 48.7133,
+    "lng": 9.0030,
+    "region": "Baden-Württemberg"
+  },
+  "websiteUrl": "http://www.eventservice-stahl.de",
+  "description": "Der Sindelfinger Kreissparkassen Triathlon steht für Sonntag, 12. September 2027 im DTU-Veranstaltungskalender. Veranstalter ist Eventservice Stahl. Ausgeschrieben sind ein Einzelwettkampf und ein Staffelwettkampf für Jedermann und Altersklassen, jeweils über die Sprintdistanz mit 400 m Schwimmen, 17 km Radfahren und 4 km Laufen. Der Veranstalter plant mit rund 600 Einzelstartern und etwa 80 Staffeln. Dazu gibt es einen Nachwuchswettkampf für die Schülerklassen mit 100 m Schwimmen, 1,1 km Rad und 600 m Laufen, für den rund 150 Starter erwartet werden. Startgebühren, Startzeit und Anmeldefrist sind für 2027 noch nicht veröffentlicht.",
+  "distanceKm": 21.4,
+  "distances": [
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 21.4,
+      "split": "0,4 km / 17 km / 4 km"
+    }
+  ]
+}

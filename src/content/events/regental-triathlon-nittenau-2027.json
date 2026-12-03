@@ -1,0 +1,30 @@
+{
+  "id": "regental-triathlon-nittenau-2027",
+  "name": "34. Regental Triathlon powered by Peppex Sports",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-30",
+    "end": "2027-05-30",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Nittenau",
+    "lat": 49.1951,
+    "lng": 12.2723,
+    "region": "Bayern"
+  },
+  "websiteUrl": "http://spoferan.com/events/34-regental-triathlon-nittenau-powered-by-peppex-sports",
+  "description": "Der TSV Nittenau richtet den 34. Regental Triathlon am Sonntag, 30. Mai 2027 im oberpfälzischen Nittenau im Regental aus. Der Termin ist im DTU-Veranstaltungskalender eingetragen. Ausgeschrieben ist ein Einzelwettkampf für Altersklassen und Jedermann über die Sprintdistanz mit 400 m Schwimmen, 19 km Radfahren und 5 km Laufen. Der Veranstalter rechnet mit rund 175 Startern, das Feld bleibt damit überschaubar und familiär. Startgebühren und Startzeit sind für 2027 noch nicht veröffentlicht; die Anmeldung läuft über die Seite des Veranstalters auf spoferan.com. Ansprechpartner ist Manfred Pöllinger vom TSV Nittenau.",
+  "distanceKm": 24.4,
+  "distances": [
+    {
+      "name": "Sprintdistanz",
+      "km": 24.4,
+      "split": "0,4 km / 19 km / 5 km"
+    }
+  ]
+}
