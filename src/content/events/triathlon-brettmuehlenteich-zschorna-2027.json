@@ -1,0 +1,30 @@
+{
+  "id": "triathlon-brettmuehlenteich-zschorna-2027",
+  "name": "37. Triathlon Brettmühlenteich",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-29",
+    "end": "2027-05-29",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Zschorna (Thiendorf)",
+    "lat": 51.2538,
+    "lng": 13.7393,
+    "region": "Sachsen"
+  },
+  "websiteUrl": "http://www.sv-motor-grossenhain.de",
+  "description": "Der SV Motor Großenhain veranstaltet am Samstag, 29. Mai 2027 den 37. Triathlon Brettmühlenteich bei Zschorna in der Gemeinde Thiendorf nördlich von Großenhain. Der Termin ist im DTU-Veranstaltungskalender eingetragen (Genehmigung 13-27-01-07181). Ausgeschrieben ist ein Einzelwettkampf für Jedermann und Altersklassen über die Sprintdistanz mit 500 m Schwimmen, 27 km Radfahren und 4 km Laufen. Der Veranstalter erwartet rund 120 Starter, das Feld bleibt damit klein und überschaubar. Gebühren, Startzeit und Meldeschluss sind für 2027 noch nicht veröffentlicht. Ansprechpartner ist Thomas Czayka.",
+  "distanceKm": 31.5,
+  "distances": [
+    {
+      "name": "Sprintdistanz",
+      "km": 31.5,
+      "split": "0,5 km / 27 km / 4 km"
+    }
+  ]
+}

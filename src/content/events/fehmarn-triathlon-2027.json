@@ -1,0 +1,49 @@
+{
+  "id": "fehmarn-triathlon-2027",
+  "name": "Fehmarn-Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-09-19",
+    "end": "2027-09-19",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Burgtiefe (Fehmarn)",
+    "lat": 54.4107,
+    "lng": 11.2008,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://fehmarn-triathlon.de/",
+  "description": "Der Fehmarn-Triathlon findet am 19. September 2027 in Burgtiefe auf der Ostseeinsel Fehmarn statt, mit Start- und Zielbereich am Tourismus Service Burgtiefe. Veranstalter ist PALM Sports. Geschwommen wird in der Ostsee auf einem Dreieckskurs mit Wasserstart; die Olympische Distanz absolviert den Kurs zweimal mit einem Landgang. Es gibt Supertriathlon (250 m / 13 km / 2,9 km), Volkstriathlon (500 m / 20 km / 5,4 km), Olympische Distanz (1,5 km / 43 km / 10 km) und einen Sprinttriathlon (750 m / 20 km / 5 km), der als Landesmeisterschaft Schleswig-Holstein ausgetragen wird und einen Startpass voraussetzt. Der erste Start ist um 09:00 Uhr (Olympische Distanz), der Sprint folgt um 10:45 Uhr. Es gelten Zeitlimits, etwa 55 Minuten Schwimmen bei der Olympischen Distanz. Early Bird gilt bis 31. März 2027, Meldeschluss ist der 31. August 2027.",
+  "distanceKm": 54.5,
+  "distances": [
+    {
+      "name": "Supertriathlon",
+      "km": 16.15,
+      "split": "0,25 km / 13 km / 2,9 km"
+    },
+    {
+      "name": "Volkstriathlon",
+      "km": 25.9,
+      "split": "0,5 km / 20 km / 5,4 km"
+    },
+    {
+      "name": "Sprintdistanz (Landesmeisterschaft SH)",
+      "km": 25.75,
+      "split": "0,75 km / 20 km / 5 km"
+    },
+    {
+      "name": "Olympische Distanz",
+      "km": 54.5,
+      "split": "1,5 km / 43 km / 10 km"
+    }
+  ],
+  "entryFee": "Early Bird bis 31.03.2027: Supertriathlon einzeln 35 €, Volkstriathlon 50 €, Sprint 60 €, Olympische Distanz 70 € (zzgl. 20 € Tageslizenz ohne Startpass)",
+  "registrationDeadline": "2027-08-31",
+  "startTime": "09:00"
+}

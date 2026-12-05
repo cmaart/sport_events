@@ -1,0 +1,44 @@
+{
+  "id": "offendorf-triathlon-ratekau-2027",
+  "name": "Offendorf-Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-07-18",
+    "end": "2027-07-18",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Offendorf (Ratekau)",
+    "lat": 53.9434,
+    "lng": 10.7668,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://offendorf-triathlon.de/",
+  "description": "Der Offendorf-Triathlon der PALM-Serie startet am 18. Juli 2027 an der Badeanstalt Offendorf in der Gemeinde Ratekau an der Lübecker Bucht. Im Programm sind drei Distanzen als Einzel- oder Staffelwettbewerb: der Supertriathlon mit 250 m Schwimmen, 12 km Rad und Lauf, der Volkstriathlon mit 500 m, 21 km und der Olympische Triathlon mit 1,5 km Schwimmen, 39 km Radfahren und 10 km Laufen. Die Radstrecke führt Richtung Kreuzkamp auf einer 9-km-Runde, die beim Volkstriathlon zweimal und bei der Olympischen Distanz viermal gefahren wird. Der erste Start erfolgt um 09:30 Uhr mit der Olympischen Distanz, es folgen Volkstriathlon (10:15 Uhr) und Supertriathlon (10:25 Uhr). Der Early-Bird-Tarif läuft bis 31. März 2027, Meldeschluss ist der 30. Juni 2027.",
+  "distanceKm": 50,
+  "distances": [
+    {
+      "name": "Supertriathlon",
+      "km": 14.75,
+      "split": "0,25 km / 12 km / 2,5 km"
+    },
+    {
+      "name": "Volkstriathlon",
+      "km": 26.5,
+      "split": "0,5 km / 21 km / 5 km"
+    },
+    {
+      "name": "Olympische Distanz",
+      "km": 50,
+      "split": "1,5 km / 39 km / 10 km"
+    }
+  ],
+  "entryFee": "Early Bird bis 31.03.2027: Supertriathlon einzeln 35 €, Volkstriathlon 50 €, Olympische Distanz 70 € (zzgl. 20 € Tageslizenz ohne Startpass); später bis 95 €",
+  "registrationDeadline": "2027-06-30",
+  "startTime": "09:30"
+}

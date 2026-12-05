@@ -1,0 +1,49 @@
+{
+  "id": "hofsee-triathlon-klempau-2027",
+  "name": "Hofsee-Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-23",
+    "end": "2027-05-23",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Klempau (Badesee Beidendorf, Lübeck)",
+    "lat": 53.7632,
+    "lng": 10.6596,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://hofsee-triathlon.de/",
+  "description": "Der Hofsee-Triathlon von PALM Sports findet am 23. Mai 2027 am Klempauer Hofsee, dem Badesee Beidendorf bei Lübeck, statt. Ausgeschrieben sind vier Wettbewerbe als Einzelstart oder Staffel: Supertriathlon (250 m / 10,5 km / 2,9 km), Volkstriathlon (500 m / 21 km / 5,2 km) und Olympische Distanz (1,5 km / 42 km / 10,4 km). Dazu kommt ein Sprinttriathlon über 750 m, 21 km und 5,2 km, der als Lauf der SHTU Landesliga Schleswig-Holstein gewertet wird. Gefahren wird auf einem 10,5 km langen Rundkurs ab der Wechselzone am See, der je nach Distanz einmal, zweimal oder viermal absolviert wird. Der Veranstalter betont die kleine Teilnehmerzahl und die neue, größere Wechselzone. Die Anmeldung über RaceResult öffnet am 5. Dezember 2026; der Early-Bird-Preis gilt bis 28. Februar 2027 (Olympische Distanz einzeln ab 70 €, Meldeschluss 9. Mai 2027).",
+  "distanceKm": 53.9,
+  "distances": [
+    {
+      "name": "Supertriathlon",
+      "km": 13.65,
+      "split": "0,25 km / 10.5 km / 2,9 km"
+    },
+    {
+      "name": "Volkstriathlon",
+      "km": 26.7,
+      "split": "0,5 km / 21 km / 5,2 km"
+    },
+    {
+      "name": "Sprinttriathlon (SHTU Landesliga)",
+      "km": 26.95,
+      "split": "0,75 km / 21 km / 5,2 km"
+    },
+    {
+      "name": "Olympische Distanz",
+      "km": 53.9,
+      "split": "1,5 km / 42 km / 10,4 km"
+    }
+  ],
+  "entryFee": "Early Bird bis 28.02.2027: Supertriathlon einzeln 35 €, Volkstriathlon 50 €, Olympische Distanz 70 € (zzgl. 20 € Tageslizenz ohne Startpass); später teurer",
+  "registrationDeadline": "2027-05-09",
+  "startTime": "09:00"
+}

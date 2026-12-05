@@ -1536,3 +1536,9 @@ Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mi
 
 Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 189 Einträge, 17 MISSING. 8 DE-Events als `-2027` aus DTU-Detailseiten + Veranstalterseiten (HTTP 200) angelegt: Goldener Hut Schifferstadt (02.05.), Barockstadt Fulda (09.05.), Citytriathlon Backnang (09.05., Anmeldung Mitte Dez.), BIEST Chiemgau (19.06., Anmeldung ab 14.11.), BraWo Salzgitter (08.08.), Salzlandsparkassen Hecklingen (28.08.), ENDURR Flowing Harz (04.–05.09.), Staffel-Triathlon Saarland Lebach (11.09.). Gebühren/Fristen offen. Noch MISSING: Frankfurter Nikolaus-Duathlon (05.12.2026), Hannover 96 Young Swim&Run, Coburg S&R, Herrenkoog (keine Website, „Folgt"), JTFO/DM-Einträge (Finals Stuttgart, Halle S&R), Salzgitter-Dublette 01.08., neuseenMAN Ferropolis (2028). Absage-Scan ÖTRV nicht erneut durchgeführt. Build grün.
 
+
+## Lauf 2026-11-27 — DTU-Lückenliste: 7 Neuanlagen
+
+Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 195 Einträge, 12 MISSING. 7 angelegt aus DTU-Detailseiten (+ Veranstalterseiten HTTP 200 geprüft, Rostock/Hallig/Nikolaus bestätigt): Frankfurter Nikolaus Duathlon (05.12.2026), Osterduathlon Godern (29.03.2027, nur DTU), Hallig-Dreeathlon (11.06.2027), Neue Rostocker WG Triathlon (11.07.2027), Elm-Lappwald Triathlon (21.08.2027), Hannover 96 Young Swim&Run (27.02.2027), Swim and Run Coburg (06.03.2027). Nicht angelegt: Herrenkoog (Website „Folgt"), JTFO/DM-Finals, neuseenMAN (2028). Gebühren/Fristen offen. Absage-Scan ÖTRV nicht durchgeführt. Build grün.
+
+---

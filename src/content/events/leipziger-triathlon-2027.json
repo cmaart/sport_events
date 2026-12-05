@@ -1,0 +1,36 @@
+{
+  "id": "leipziger-triathlon-2027",
+  "name": "44. LEIPZIGER Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-07-25",
+    "end": "2027-07-25",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Kulkwitzer See (Leipzig)",
+    "lat": 51.307,
+    "lng": 12.2472,
+    "region": "Sachsen"
+  },
+  "websiteUrl": "https://www.leipziger-triathlon.de/",
+  "description": "Der Leipziger Triathlon e.V. richtet am Sonntag, 25. Juli 2027 die 44. Auflage des LEIPZIGER Triathlons am Kulkwitzer See aus; die Veranstaltung gibt es seit 1984. Der Olympische Triathlon (1.590 m Schwimmen, 42 km Rad, 10 km Laufen) kann einzeln oder als Staffel absolviert werden, die Radstrecke ist vollständig gesperrt und flach. 2027 wird die Olympische Distanz als eigenständige Veranstaltung mit eigener Wettkampfordnung für Sportler ohne DTU-Startpass durchgeführt, eine Tageslizenz entfällt. Zusätzlich ist im DTU-Kalender der Sprint100 mit 590 m, 22 km und 5 km eingetragen; der Sprint-Fitnesstriathlon öffnet die Anmeldung wegen offener Abstimmung mit dem Sächsischen Triathlon Verband erst am 16. Januar 2027. Die Anmeldung zum Olympischen Triathlon startete am 1. Dezember 2026.",
+  "distanceKm": 53.59,
+  "distances": [
+    {
+      "name": "Sprint100",
+      "km": 27.59,
+      "split": "0,59 km / 22 km / 5 km"
+    },
+    {
+      "name": "Olympischer Triathlon",
+      "km": 53.59,
+      "split": "1,59 km / 42 km / 10 km"
+    }
+  ]
+}

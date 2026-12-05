@@ -1,0 +1,30 @@
+{
+  "id": "grafschafter-sparkassen-crossduathlon-2027",
+  "name": "19. Grafschafter Sparkassen Crossduathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Duathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-09-25",
+    "end": "2027-09-25",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Grafschaft-Bölingen",
+    "lat": 50.5675,
+    "lng": 7.0829,
+    "region": "Rheinland-Pfalz"
+  },
+  "websiteUrl": "http://www.tus-ahrweiler-triathlon.de",
+  "description": "Der TuS Ahrweiler 1898 richtet am Samstag, 25. September 2027 den 19. Grafschafter Sparkassen Crossduathlon in Grafschaft-Bölingen im Landkreis Ahrweiler aus. Der Termin steht im DTU-Veranstaltungskalender (Genehmigung 11-27-04-07221). Gelaufen und gefahren wird im Gelände: 3 km Laufen, 13 km Mountainbike und abschließend 1,5 km Laufen, ausgeschrieben für Jedermann und Altersklassen sowie für Junioren. Der Veranstalter rechnet mit etwa 15 Teilnehmern, der Wettkampf ist damit sehr überschaubar. Gebühren, Startzeit und Meldeschluss sind noch nicht veröffentlicht; Ansprechpartner ist Rainer Kehrbusch.",
+  "distanceKm": 17.5,
+  "distances": [
+    {
+      "name": "Sprintdistanz Crossduathlon",
+      "km": 17.5,
+      "split": "3 km / 13 km / 1,5 km"
+    }
+  ]
+}
