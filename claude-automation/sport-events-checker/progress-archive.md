@@ -1542,3 +1542,7 @@ Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mi
 Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 195 Einträge, 12 MISSING. 7 angelegt aus DTU-Detailseiten (+ Veranstalterseiten HTTP 200 geprüft, Rostock/Hallig/Nikolaus bestätigt): Frankfurter Nikolaus Duathlon (05.12.2026), Osterduathlon Godern (29.03.2027, nur DTU), Hallig-Dreeathlon (11.06.2027), Neue Rostocker WG Triathlon (11.07.2027), Elm-Lappwald Triathlon (21.08.2027), Hannover 96 Young Swim&Run (27.02.2027), Swim and Run Coburg (06.03.2027). Nicht angelegt: Herrenkoog (Website „Folgt"), JTFO/DM-Finals, neuseenMAN (2028). Gebühren/Fristen offen. Absage-Scan ÖTRV nicht durchgeführt. Build grün.
 
 ---
+
+## Lauf 2026-11-29 — Kurzlauf: DTU-Liste leer, 2 Neuanlagen
+
+Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 2 MISSING. Angelegt: 34. Hofheimer Triathlon (24.07.2027, Mitteldistanz kehrt zurück; tria-hofheim.de Meldung 12.11.2026 + DTU; Strecken/Gebühren 2027 noch offen) und 18. Haßbergritt Hofheim (08.05.2027, Rad, 3 Strecken, km erst am 07.05.2027 bekannt; Gebühr, Limit 300, Start 14:00). Herrenkoog weiter ohne Website → BACKLOG. ÖTRV-2027-Absage-Scan (Seiten 0-3): keine ABGESAGT. Mindestziel 8 Neuanlagen NICHT erreicht (Discovery-Quellen hdsports/cycloworld/Challenge/IRONMAN nicht gescannt). Build grün (600 Seiten).

@@ -1,0 +1,30 @@
+{
+  "id": "vr-bank-swimrun-elmshorn-2027",
+  "name": "VR-Bank Swim&Run Elmshorn",
+  "sport": "triathlon",
+  "categories": [
+    "Aquathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-03-21",
+    "end": "2027-03-21",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Elmshorn",
+    "lat": 53.7538,
+    "lng": 9.6531,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://www.tri-emtv.de/index.php",
+  "description": "Der 18. VR-Bank Swim&Run des TRI-EMTV Elmshorn findet am Sonntag, 21. März 2027 in Elmshorn statt und kombiniert 0,5 km Schwimmen mit 5 km Laufen. Die DTU erwartet rund 120 Teilnehmer in der Jedermann- und Altersklassenwertung. Der Verein führt den Wettkampf neben dem Duathlon und dem VR Bank TriSwim x100 in seinem Veranstaltungskalender, das Programm für 2027 ist auf der Vereinsseite noch nicht ausgeschrieben. Gebühren und Anmeldeschluss sind deshalb offen.",
+  "distances": [
+    {
+      "name": "Swim&Run",
+      "km": 5.5,
+      "split": "0,5 km / 5 km"
+    }
+  ],
+  "distanceKm": 5.5
+}

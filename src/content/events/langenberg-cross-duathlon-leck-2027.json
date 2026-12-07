@@ -1,0 +1,31 @@
+{
+  "id": "langenberg-cross-duathlon-leck-2027",
+  "name": "Langenberg Cross-Duathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Duathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-03-27",
+    "end": "2027-03-27",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Klintum (Leck)",
+    "lat": 54.775,
+    "lng": 8.965,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://my.raceresult.com/433995/home",
+  "registrationUrl": "https://my.raceresult.com/433995/home",
+  "description": "Der Langenberg Cross-Duathlon des SV Enge-Sande findet am Samstag, 27. März 2027 in Klintum bei Leck in Nordfriesland statt. Gelaufen werden 4 km, danach geht es 8 km mit dem Mountainbike durchs Gelände und zum Schluss folgen 2 km Laufen. Für die Jugend A und B gibt es laut DTU-Kalender eigene Wertungen auf kürzeren Strecken. Die DTU rechnet mit etwa zehn Teilnehmern je Wertung, es handelt sich also um ein kleines, familiäres Saisonauftaktrennen. Die Anmeldung läuft über die Raceresult-Seite des Veranstalters, Gebühren und Meldeschluss stehen dort noch nicht fest.",
+  "distances": [
+    {
+      "name": "Cross-Duathlon",
+      "km": 14,
+      "split": "4 km / 8 km / 2 km"
+    }
+  ],
+  "distanceKm": 14
+}

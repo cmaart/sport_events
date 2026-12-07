@@ -1,0 +1,43 @@
+{
+  "id": "7-tuerme-triathlon-luebeck-2027",
+  "name": "7 Türme Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz",
+    "Olympische Distanz",
+    "Mitteldistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-06-13",
+    "end": "2027-06-13",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Lübeck",
+    "lat": 53.8625,
+    "lng": 10.673,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://www.7-tuerme-triathlon.de/",
+  "description": "Der 7 Türme Triathlon von Trisport Lübeck findet am Sonntag, 13. Juni 2027 rund um die Sportanlage Falkenwiese und den Stadtpark in der Lübecker Innenstadt statt (vorbehaltlich der behördlichen Genehmigungen). Angeboten werden laut Ausschreibung vom 07.12.2026 der Volkstriathlon (0,5 km Schwimmen, 18 km Rad, 5 km Laufen), die Olympische Distanz (1,5 km, 36 km, 10 km) und die Mitteldistanz (1,9 km, 90 km, 20 km), jeweils als Einzelstart oder Staffel, dazu der Team Sprint der Landesliga Schleswig-Holstein. Die Radrunde misst 18 km und wird je nach Distanz ein-, zwei- oder fünfmal gefahren, gelaufen wird in Runden von gut 5 km. Alle Wettbewerbe stehen unter dem Motto Triathlon gegen Krebs, Spenden bei der Anmeldung gehen an die Initiative UKSH Gutes tun. Teilnehmer ohne Startpass lösen bei Olympischer Distanz eine Tageslizenz für 20 €, bei der Mitteldistanz für 25 €. Der Anmeldestart ist der 1. Januar 2027, der erste Start der Mitteldistanz folgt um 09:45 Uhr.",
+  "distances": [
+    {
+      "name": "Volkstriathlon",
+      "km": 23.5,
+      "split": "0,5 km / 18 km / 5 km"
+    },
+    {
+      "name": "Olympische Distanz",
+      "km": 47.5,
+      "split": "1,5 km / 36 km / 10 km"
+    },
+    {
+      "name": "Mitteldistanz",
+      "km": 111.9,
+      "split": "1,9 km / 90 km / 20 km"
+    }
+  ],
+  "startTime": "09:45",
+  "distanceKm": 111.9
+}

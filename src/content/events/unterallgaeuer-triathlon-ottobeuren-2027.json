@@ -1,0 +1,36 @@
+{
+  "id": "unterallgaeuer-triathlon-ottobeuren-2027",
+  "name": "Unterallgäuer Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Olympische Distanz",
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-06-19",
+    "end": "2027-06-19",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Ottobeuren",
+    "lat": 47.94,
+    "lng": 10.297,
+    "region": "Bayern"
+  },
+  "websiteUrl": "https://triathlon-ottobeuren.de/",
+  "description": "Der 36. Unterallgäuer Triathlon des TSV Ottobeuren findet am Samstag, 19. Juni 2027 in Ottobeuren im Unterallgäu statt. Laut DTU-Kalender gibt es die Kurzdistanz mit 1,5 km Schwimmen, 40 km Rad und 10 km Laufen sowie einen Volkstriathlon über 0,5 km, 20 km und 5 km, der auch als Staffel gestartet werden kann. Die DTU erwartet rund 370 Teilnehmer auf der Kurzdistanz und etwa 250 Einzelstarter im Volkstriathlon. Die Ausgabe 2026 war die 35. und lief am 27. Juni 2026. Die Veranstalterseite nennt für 2027 noch keine Details, Anmeldung und Gebühren sind deshalb offen.",
+  "distances": [
+    {
+      "name": "Olympische Distanz",
+      "km": 51.5,
+      "split": "1,5 km / 40 km / 10 km"
+    },
+    {
+      "name": "Volkstriathlon",
+      "km": 25.5,
+      "split": "0,5 km / 20 km / 5 km"
+    }
+  ],
+  "distanceKm": 51.5
+}

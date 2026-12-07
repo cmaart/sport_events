@@ -1,0 +1,35 @@
+{
+  "id": "x-triathlon-hahnenklee-2027",
+  "name": "X-Triathlon Hahnenklee",
+  "sport": "triathlon",
+  "categories": [
+    "Cross-Triathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-06-26",
+    "end": "2027-06-26",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Goslar-Hahnenklee",
+    "lat": 51.81,
+    "lng": 10.345,
+    "region": "Niedersachsen"
+  },
+  "websiteUrl": "https://x-triathlon.de/",
+  "registrationUrl": "https://inflame-shop.com/x-triathlon-hahnenklee/?attribute_pa_format=single",
+  "description": "Der X-Triathlon Hahnenklee ist ein neues Cross-Triathlon-Event im Oberharz und wird am Samstag, 26. Juni 2027 erstmals ausgetragen, ausgerichtet von Inflame Events. Gestartet wird am Kranicher Teich, die Wechselzone liegt im Kurpark und das Ziel auf dem Bocksberg-Gipfel. Die Strecke besteht aus 500 m Schwimmen, 27 km Mountainbike und 5 km Trailrun, die Zeit läuft auch in den Wechseln durchgehend. Es gibt drei Formate: Single für Einzelstarter, Twin für Zweierteams, die gemeinsam ins Ziel kommen, und Relay als Staffel zu zweit oder zu dritt. Die Startgebühren steigen in drei Stufen: Single 67 € bis 25.12.2026 (limitiert auf 100 Plätze), 82 € bis 25.03.2027 und 92 € bis 25.05.2027, Twin 120 bis 170 €, Relay 165 €. Der erste Start (Single) ist vorläufig für 14:00 Uhr angesetzt, Zielschluss gegen 18:15 Uhr. Insgesamt stehen 400 Single-Startplätze, 150 Twin-Teams und 120 Staffeln zur Verfügung.",
+  "distances": [
+    {
+      "name": "X-Triathlon (Single, Twin, Relay)",
+      "km": 32.5,
+      "split": "0,5 km / 27 km / 5 km"
+    }
+  ],
+  "entryFee": "Single 67 € (Early Bird bis 25.12.2026, limitiert), 82 € bis 25.03.2027, 92 € bis 25.05.2027; Twin 120–170 € pro Team; Relay 165 € pro Staffel",
+  "registrationDeadline": "2027-05-25",
+  "startTime": "14:00",
+  "participantLimit": 400,
+  "distanceKm": 32.5
+}

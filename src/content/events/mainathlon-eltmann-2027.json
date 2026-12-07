@@ -1,0 +1,30 @@
+{
+  "id": "mainathlon-eltmann-2027",
+  "name": "mainathlon Eltmann",
+  "sport": "triathlon",
+  "categories": [
+    "Cross-Triathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-07-17",
+    "end": "2027-07-17",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Eltmann",
+    "lat": 49.9778,
+    "lng": 10.6692,
+    "region": "Bayern"
+  },
+  "websiteUrl": "https://mainathlon.de/",
+  "description": "Der mainathlon der SG Eltmann ist ein Cross-Triathlon am Main in Unterfranken und findet laut DTU-Kalender am Samstag, 17. Juli 2027 in Eltmann statt. Die Distanz umfasst 0,75 km Schwimmen, 23 km Radfahren im Gelände und 7,3 km Laufen und wird als Einzelwettkampf oder als Staffel ausgetragen. Die DTU rechnet mit rund 250 Einzelstartern und bis zu 300 Teilnehmern in Staffelteams. Die Veranstalterseite war beim Abruf nicht erreichbar, Gebühren, Startzeit und Anmeldeschluss für 2027 sind daher noch offen.",
+  "distances": [
+    {
+      "name": "Cross-Triathlon",
+      "km": 31.05,
+      "split": "0,75 km / 23 km / 7,3 km"
+    }
+  ],
+  "distanceKm": 31.05
+}
