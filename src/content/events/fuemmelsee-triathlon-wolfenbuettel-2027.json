@@ -1,0 +1,39 @@
+{
+  "id": "fuemmelsee-triathlon-wolfenbuettel-2027",
+  "name": "32. Fümmelsee-Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-06-20",
+    "end": "2027-06-20",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Wolfenbüttel",
+    "lat": 52.156,
+    "lng": 10.55,
+    "region": "Niedersachsen"
+  },
+  "websiteUrl": "http://www.fuemmelsee-triathlon.de",
+  "description": "Der 32. Fümmelsee-Triathlon findet am Sonntag, 20. Juni 2027 in Wolfenbüttel statt und steht im DTU-Kalender. Für Jedermann und Altersklassen gibt es die Sprintdistanz mit 400 m Schwimmen, 20 km Rad und 5 km Laufen, als Einzel- oder Staffelstart. Zusätzlich werden Wettbewerbe für Schüler D bis A sowie Jugend B, Jugend A und Junioren ausgeschrieben, die Strecken reichen von 50 m Schwimmen, 1 km Rad und 200 m Laufen bis zu 400 m, 20 km und 5 km. Gebühren, Anmeldefrist und Startzeiten sind im DTU-Eintrag nicht genannt und stehen auf der Veranstalterseite, sobald sie veröffentlicht werden.",
+  "distances": [
+    {
+      "name": "Sprint (Einzel/Staffel)",
+      "km": 25.4,
+      "split": "0,4 km / 20 km / 5 km"
+    },
+    {
+      "name": "Jugend A / Junioren",
+      "km": 25.4,
+      "split": "0,4 km / 20 km / 5 km"
+    },
+    {
+      "name": "Schüler A / Jugend B",
+      "km": 12.9,
+      "split": "0,4 km / 10 km / 2,5 km"
+    }
+  ]
+}

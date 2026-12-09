@@ -1546,3 +1546,9 @@ Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mi
 ## Lauf 2026-11-29 — Kurzlauf: DTU-Liste leer, 2 Neuanlagen
 
 Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 2 MISSING. Angelegt: 34. Hofheimer Triathlon (24.07.2027, Mitteldistanz kehrt zurück; tria-hofheim.de Meldung 12.11.2026 + DTU; Strecken/Gebühren 2027 noch offen) und 18. Haßbergritt Hofheim (08.05.2027, Rad, 3 Strecken, km erst am 07.05.2027 bekannt; Gebühr, Limit 300, Start 14:00). Herrenkoog weiter ohne Website → BACKLOG. ÖTRV-2027-Absage-Scan (Seiten 0-3): keine ABGESAGT. Mindestziel 8 Neuanlagen NICHT erreicht (Discovery-Quellen hdsports/cycloworld/Challenge/IRONMAN nicht gescannt). Build grün (600 Seiten).
+
+## Lauf 2026-12-03 — Kurzlauf: 2 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 4 MISSING. Angelegt (nur DTU-Detailseite, Gebühr/Startzeit offen): 34. Regental Triathlon Nittenau (30.05.2027, Sprint) und Sindelfinger Kreissparkassen Triathlon (12.09.2027, Sprint). Nicht angelegt: Herrenkoog (keine Website), Die Finals Stuttgart (Finals-Eintrag). Mindestziel 8 NICHT erreicht; Discovery-Quellen (hdsports/cycloworld/Challenge/IRONMAN), ÖTRV-Absage-Scan und Enrichment der Nicht-Fokus-Events nicht durchgeführt. Build grün (603 Seiten).
+
+---

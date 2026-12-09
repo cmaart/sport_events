@@ -1,0 +1,35 @@
+{
+  "id": "schongau-triathlon-2027",
+  "name": "15. Schongau Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz",
+    "Olympische Distanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-08-01",
+    "end": "2027-08-01",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Schongau",
+    "lat": 47.811,
+    "lng": 10.899,
+    "region": "Bayern"
+  },
+  "websiteUrl": "http://www.schongau-triathlon.de",
+  "description": "Das TriTeam im TSV Schongau richtet den 15. Schongau Triathlon am Sonntag, 1. August 2027 aus; der Termin steht im DTU-Kalender. Ausgeschrieben sind eine Sprintdistanz mit 500 m Schwimmen, 20 km Rad und 5 km Laufen sowie eine Kurzdistanz mit 1,5 km, 43 km und 10 km, jeweils als Einzel- und Staffelwettbewerb für Jedermann und Altersklassen. Der Veranstalter rechnet mit je 235 Einzelstartern pro Distanz und je 15 Staffeln. Gebühren und Anmeldefrist sind noch nicht veröffentlicht; Rückfragen gehen an die Orga-Adresse auf schongau-triathlon.de.",
+  "distances": [
+    {
+      "name": "Sprint",
+      "km": 25.5,
+      "split": "0,5 km / 20 km / 5 km"
+    },
+    {
+      "name": "Kurzdistanz",
+      "km": 54.5,
+      "split": "1,5 km / 43 km / 10 km"
+    }
+  ]
+}

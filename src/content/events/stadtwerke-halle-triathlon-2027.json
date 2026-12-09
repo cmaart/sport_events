@@ -1,0 +1,39 @@
+{
+  "id": "stadtwerke-halle-triathlon-2027",
+  "name": "36. Stadtwerke Halle Triathlon / DM Swim & Run",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-08-22",
+    "end": "2027-08-22",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Halle (Saale)",
+    "lat": 51.46,
+    "lng": 12.005,
+    "region": "Sachsen-Anhalt"
+  },
+  "websiteUrl": "http://www.triathlon-halle.de",
+  "description": "Der SV Halle Triathlon veranstaltet den 36. Stadtwerke Halle Triathlon am Sonntag, 22. August 2027 in Halle (Saale); laut DTU-Kalender ist er zugleich mit der Deutschen Meisterschaft im Swim & Run verbunden. Für Jedermann und Altersklassen steht die Sprintdistanz mit 750 m Schwimmen, 20 km Rad und 5 km Laufen auf dem Programm, teils als Wertung der Landesliga und der Landesmeisterschaften der Jugend. Eine kürzere Variante mit 400 m, 10 km und 3 km sowie Schüler- und Jugendstrecken ergänzen das Angebot. Gebühren und Anmeldefrist hat der Veranstalter noch nicht genannt.",
+  "distances": [
+    {
+      "name": "Sprint",
+      "km": 25.75,
+      "split": "0,75 km / 20 km / 5 km"
+    },
+    {
+      "name": "Kurz (Sonstige)",
+      "km": 13.4,
+      "split": "0,4 km / 10 km / 3 km"
+    },
+    {
+      "name": "Schüler A / Jugend B",
+      "km": 12.9,
+      "split": "0,4 km / 10 km / 2,5 km"
+    }
+  ]
+}
