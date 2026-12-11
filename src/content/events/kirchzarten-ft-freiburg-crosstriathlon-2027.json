@@ -1,0 +1,35 @@
+{
+  "id": "kirchzarten-ft-freiburg-crosstriathlon-2027",
+  "name": "33. SVK & FT Crosstriathlon Kirchzarten/Freiburg",
+  "sport": "triathlon",
+  "categories": [
+    "Cross-Triathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-04-10",
+    "end": "2027-04-10",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Freiburg im Breisgau (Roßkopf)",
+    "lat": 47.9835,
+    "lng": 7.8765,
+    "region": "Baden-Württemberg"
+  },
+  "websiteUrl": "https://svkirchzarten.de/triathlon/svk-ft-cross-triathlon/",
+  "description": "Der 33. Crosstriathlon des SV Kirchzarten und der Freiburger Turnerschaft von 1844 findet am Samstag, 10. April 2027 statt. Geschwommen wird ohne Neoprenanzug im 25-Meter-Becken des FT-Schwimmbads an der Schwarzwaldstraße, in drei bis vier Gruppen mit je etwa zehn Personen. Danach folgt ein Jagdstart auf die Radstrecke: 17,7 km mit 460 Höhenmetern auf mindestens drei Meter breiten Waldwegen rund um den Roßkopf, erlaubt sind Mountainbikes sowie Cross- und Gravelbikes, es besteht Helmpflicht. Den Abschluss bildet ein 7,7 km langer Traillauf mit 160 Höhenmetern zum Kanonenplatz. Das Ziel schließt zwei Stunden nach dem Radstart, gewertet werden Damen und Herren, dazu gibt es Staffeln aus zwei oder drei Personen. Das Teilnehmerfeld ist auf 40 Einzelstarter und 15 Staffeln begrenzt.",
+  "distanceKm": 26.15,
+  "elevationGainM": 620,
+  "distances": [
+    {
+      "name": "Crosstriathlon (Einzel und Staffel)",
+      "km": 26.15,
+      "elevationGainM": 620,
+      "split": "0,75 km / 17,7 km / 7,7 km"
+    }
+  ],
+  "entryFee": "Einzel 40 € (bis 31.01.2027), 45 € (ab 01.02.), 50 € (ab 10.03.); Staffel 50 / 55 / 60 €",
+  "startTime": "09:00",
+  "participantLimit": 55
+}

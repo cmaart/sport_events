@@ -1,0 +1,29 @@
+{
+  "id": "x-duathlon-trier-2027",
+  "name": "19. Int. X-Duathlon Trier",
+  "sport": "triathlon",
+  "categories": [
+    "Duathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Trier",
+    "lat": 49.7596,
+    "lng": 6.6439,
+    "region": "Rheinland-Pfalz"
+  },
+  "description": "Der 19. Internationale X-Duathlon wird vom Post-Sportverein Trier, Abteilung Triathlon, am 28. Februar 2027 ausgerichtet und ist im Kalender der Deutschen Triathlon Union eingetragen. Die Jedermann-Wertung läuft über die Sprintdistanz mit 2,5 km Laufen, 11,6 km Radfahren und erneut 2,5 km Laufen, auch als Staffel für Teams. Für die Elite und U23 steht eine Kurzdistanz mit 5 km Laufen auf dem Programm, die zugleich Landesmeisterschaft ist. Dazu kommen Schüler- und Jugendklassen von 6 bis 17 Jahren mit kürzeren Strecken, etwa 1,5 / 6 / 1 km bei den 12- bis 13-Jährigen. Die DTU erwartet 75 Einzelstarter und 30 Staffeln in der Jedermann-Klasse. Der Veranstalter erreicht das Orga-Team unter x-duathlon@triposttrier.de.",
+  "distanceKm": 16.6,
+  "distances": [
+    {
+      "name": "Sprintdistanz (Jedermann / Altersklassen)",
+      "km": 16.6,
+      "split": "2,5 km / 11,6 km / 2,5 km"
+    }
+  ]
+}

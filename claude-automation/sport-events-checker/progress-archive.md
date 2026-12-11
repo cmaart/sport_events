@@ -1552,3 +1552,7 @@ Fokus-Set 20/20 unverändert (kept 20, added 0, dropped 0; DE 13, AT 7), alle mi
 Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 4 MISSING. Angelegt (nur DTU-Detailseite, Gebühr/Startzeit offen): 34. Regental Triathlon Nittenau (30.05.2027, Sprint) und Sindelfinger Kreissparkassen Triathlon (12.09.2027, Sprint). Nicht angelegt: Herrenkoog (keine Website), Die Finals Stuttgart (Finals-Eintrag). Mindestziel 8 NICHT erreicht; Discovery-Quellen (hdsports/cycloworld/Challenge/IRONMAN), ÖTRV-Absage-Scan und Enrichment der Nicht-Fokus-Events nicht durchgeführt. Build grün (603 Seiten).
 
 ---
+
+## Lauf 2026-12-05 — 6 DTU-Neuanlagen, 1 Absage
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7). `dtu-calendar-diff.mjs`: 8 MISSING → 6 angelegt (Hofsee Klempau 23.05., Offendorf Ratekau 18.07., Fehmarn 19.09. mit Strecken/Gebühren/Frist/Startzeit von der PALM-Sports-Seite; 44. Leipziger Triathlon 25.07. mit Veranstalterseite; Brettmühlenteich Zschorna 29.05. und 19. Grafschafter Crossduathlon 25.09. nur DTU-Daten). Nicht angelegt: Herrenkoog (Website 403/keine Infos), Die Finals Stuttgart. **ÖTRV-Scan: Ultra Triathlon Bad Radkersburg 2027 abgesagt** (ultratriathlon.at bestätigt, Vollsperre-Auflage) → Datei entfernt, CLAUDE.md-Liste ergänzt. Discovery-Quellen (hdsports/cycloworld/Challenge/IRONMAN) nicht gescannt; Mindestziel 8 nicht erreicht. Build grün (608 Seiten).
