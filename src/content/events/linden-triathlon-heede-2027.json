@@ -1,0 +1,20 @@
+{
+  "id": "linden-triathlon-heede-2027",
+  "name": "2. Linden Triathlon",
+  "sport": "triathlon",
+  "categories": ["Sprintdistanz", "Olympische Distanz"],
+  "country": "DE",
+  "dates": { "start": "2027-06-27", "end": "2027-06-27", "confirmed": true },
+  "location": { "name": "Heede (Emsland)", "lat": 52.9506, "lng": 7.3436, "region": "Niedersachsen" },
+  "websiteUrl": "https://www.rwheede.de/index.php/linden-triathlon-2027",
+  "registrationUrl": "https://portal.run-timing.de/1056/registration",
+  "description": "Der Linden Triathlon des SV Rot-Weiß Heede findet am Sonntag, 27. Juni 2027, zum zweiten Mal am Heeder See im Emsland statt. Der Start liegt an der Hermann-Abels-Straße in Heede, der erste Start erfolgt ab 09:30 Uhr. Angeboten werden die Sprintdistanz als Einzel- oder Dreier-Staffelwettbewerb mit 500 m Schwimmen, 22 km Radfahren in zwei Runden und 5 km Laufen sowie die Olympische Distanz mit 1,5 km Schwimmen, 42 km Rad in vier Runden und 10 km Laufen in zwei Runden. Das Startgeld beträgt 55 € für den Sprint, 75 € für die Sprint-Staffel und 75 € für die Olympische Distanz; bei Anmeldung bis 1. März 2027 gibt es 5 € Frühbucherrabatt. Die Anmeldung läuft über das Portal von run-timing und endet am 15. Juni 2027. Der Veranstalter ist im DTU-Kalender gelistet.",
+  "distances": [
+    { "name": "Sprint (Einzel und Staffel)", "km": 27.5, "split": "0,5 km / 22 km / 5 km" },
+    { "name": "Olympische Distanz", "km": 53.5, "split": "1,5 km / 42 km / 10 km" }
+  ],
+  "entryFee": "Sprint 55 €, Sprint-Staffel 75 €, Olympische Distanz 75 €; 5 € Frühbucherrabatt bis 01.03.2027",
+  "registrationDeadline": "2027-06-15",
+  "startTime": "09:30",
+  "distanceKm": 53.5
+}
