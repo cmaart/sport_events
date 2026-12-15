@@ -1,0 +1,15 @@
+{
+  "id": "swim-run-koeln-2027",
+  "name": "Swim & Run Köln",
+  "sport": "triathlon",
+  "categories": ["Aquathlon"],
+  "country": "DE",
+  "dates": { "start": "2027-06-13", "end": "2027-06-13", "confirmed": true },
+  "location": { "name": "Fühlinger See, Köln", "lat": 51.0286, "lng": 6.9531, "region": "Nordrhein-Westfalen" },
+  "websiteUrl": "http://swim-run-koeln.de",
+  "description": "Der Swim & Run Köln von pulsschlag Event findet am Sonntag, 13. Juni 2027, am Fühlinger See im Kölner Norden statt. Der Veranstalter kündigt auf seiner Seite an, dass der Swim & Run 2027 als Multisport-Event an den Fühlinger See kommt. Es gibt eine kurze Strecke mit 500 m Schwimmen und 5 km Laufen sowie eine lange Strecke mit 1.000 m Schwimmen und 10 km Laufen, jeweils als Einzel- oder Staffelstart. Laut DTU-Kalender werden rund 700 Einzelstarter und je 100 Staffeln pro Strecke erwartet. Für die Anmeldung gibt es einen Frühbucherpreis, dessen Frist laut Veranstalter am 29. November endet; Startgebühren und Startzeiten sind noch nicht veröffentlicht.",
+  "distances": [
+    { "name": "Kurz (Einzel und Staffel)", "km": 5.5, "split": "0,5 km / 5 km" },
+    { "name": "Lang (Einzel und Staffel)", "km": 11, "split": "1 km / 10 km" }
+  ]
+}

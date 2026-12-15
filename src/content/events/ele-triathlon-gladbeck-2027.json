@@ -1,0 +1,16 @@
+{
+  "id": "ele-triathlon-gladbeck-2027",
+  "name": "ELE-Triathlon Gladbeck",
+  "sport": "triathlon",
+  "categories": ["Sprintdistanz", "Olympische Distanz"],
+  "country": "DE",
+  "dates": { "start": "2027-05-23", "end": "2027-05-23", "confirmed": true },
+  "location": { "name": "Gladbeck (Freibad, Nähe Schloss Wittringen)", "lat": 51.5716, "lng": 6.9812, "region": "Nordrhein-Westfalen" },
+  "websiteUrl": "https://sv13.de/index.php/ele-triathlon/ele-triathlon-01",
+  "description": "Der ELE-Triathlon des SV Gladbeck 13 findet am Sonntag, 23. Mai 2027, in Gladbeck im nördlichen Ruhrgebiet statt. Die Anmeldung ist seit dem 15. Oktober 2026 online geöffnet. Laut DTU-Kalender gibt es fünf Wettbewerbe: ein Einsteigerformat mit 200 m Schwimmen, 11 km Rad und 2,5 km Laufen, die Sprintdistanz mit 500 m, 22 km und 5 km sowie die Kurzdistanz mit 1 km Schwimmen, 38,5 km Rad und 10 km Laufen. Für den Einsteigerwettbewerb und den Sprint gibt es zusätzlich Staffelwertungen. Der Veranstalter erwartet im Sprint rund 600 Einzelstarter und bei der Kurzdistanz rund 240; im Jahr 2026 sprach die lokale Berichterstattung von rund 1.000 Teilnehmern insgesamt. Damit gehört der ELE-Triathlon zu den größeren Breitensport-Triathlons der Region. Startgebühren, Startzeiten und Meldeschluss nennt der Veranstalter für 2027 noch nicht.",
+  "distances": [
+    { "name": "Einsteiger (Einzel und Staffel)", "km": 13.7, "split": "0,2 km / 11 km / 2,5 km" },
+    { "name": "Sprint (Einzel und Staffel)", "km": 27.5, "split": "0,5 km / 22 km / 5 km" },
+    { "name": "Kurzdistanz", "km": 49.5, "split": "1 km / 38,5 km / 10 km" }
+  ]
+}
