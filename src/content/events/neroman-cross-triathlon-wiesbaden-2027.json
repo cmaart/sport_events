@@ -1,0 +1,30 @@
+{
+  "id": "neroman-cross-triathlon-wiesbaden-2027",
+  "name": "29. Neroman Cross-Triathlon + Swim&Bike",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz",
+    "Cross-Triathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Wiesbaden",
+    "lat": 50.0826,
+    "lng": 8.24,
+    "region": "Hessen"
+  },
+  "websiteUrl": "https://www.lcolympia.de/index.php/events-menue/neroman/programm",
+  "description": "Der Neroman des LC Olympia Wiesbaden ist der Triathlon-Klassiker der Landeshauptstadt und des Rhein-Main-Gebiets. Die 29. Ausgabe ist laut Veranstalter für Samstag, den 8. Mai 2027, geplant; die Anmeldung öffnet am 1. Februar 2027, die Ausschreibung steht als PDF auf der Vereinsseite. Der DTU-Kalender führt den Wettkampf als Cross-Triathlon mit Swim&Bike-Wertung. Im Jedermann- und Altersklassenwettbewerb über die Sprintdistanz sind 500 m Schwimmen, 20 km Radfahren und 5 km Laufen zu absolvieren, zusätzlich gibt es eine Staffelwertung und Starts für Schüler. Der Veranstalter rechnet mit rund 300 Einzelstartern und etwa 20 Staffeln. Startgebühren und Startzeiten nennt die Seite für 2027 noch nicht; Ort und Koordinaten sind auf die Stadt Wiesbaden gesetzt.",
+  "distances": [
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 25.5,
+      "split": "0,5 km / 20 km / 5 km"
+    }
+  ]
+}

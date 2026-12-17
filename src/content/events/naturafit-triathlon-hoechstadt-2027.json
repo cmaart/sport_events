@@ -1,0 +1,35 @@
+{
+  "id": "naturafit-triathlon-hoechstadt-2027",
+  "name": "naturafit Triathlon Höchstadt",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz",
+    "Olympische Distanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-09-19",
+    "end": "2027-09-19",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Höchstadt an der Aisch",
+    "lat": 49.7001,
+    "lng": 10.7597,
+    "region": "Bayern"
+  },
+  "websiteUrl": "https://www.hoechstadt-triathlon.de",
+  "description": "Der naturafit Triathlon des Höchstadter Triathlon e.V. findet laut DTU-Kalender am Sonntag, den 19. September 2027, in Höchstadt an der Aisch statt. Angeboten werden die Sprintdistanz mit 400 m Schwimmen, 20 km Rad und 5 km Laufen sowie die Kurzdistanz mit 1,5 km Schwimmen, 40 km Radfahren und 10 km Laufen, jeweils als Einzel- und Staffelwettkampf. Die Radstrecke führt über Aisch bis Zentbechhofen und zwischen Etzelskirchen und Zentbechhofen und wird im Vorfeld als GPX-Datei veröffentlicht; Straßen rund um das Freibad werden bis in den Nachmittag gesperrt. Die Vereinsseite zeigt noch die Ausgabe vom 20. September 2026, Gebühren, Startzeit und Meldeschluss für 2027 sind noch offen.",
+  "distances": [
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 25.4,
+      "split": "0,4 km / 20 km / 5 km"
+    },
+    {
+      "name": "Kurzdistanz (Einzel und Staffel)",
+      "km": 51.5,
+      "split": "1,5 km / 40 km / 10 km"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "aischgrund-triathlon-neustadt-2027",
+  "name": "39. Aischgrund TRIathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-08-29",
+    "end": "2027-08-29",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Neustadt an der Aisch",
+    "lat": 49.5786,
+    "lng": 10.6122,
+    "region": "Bayern"
+  },
+  "websiteUrl": "https://www.tri-nea.de",
+  "description": "Der Aischgrund TRIathlon des Vereins TRI-NEA in Neustadt an der Aisch geht 2027 in die 39. Runde und ist im DTU-Kalender für Sonntag, den 29. August 2027, eingetragen. Die Sprintdistanz umfasst 400 m Schwimmen, 20 km Radfahren und 5 km Laufen auf Waldwegen; Staffeln sind ab 14 Jahren möglich. Der Veranstalter beschreibt den Wettkampf als familiär und überschaubar, mit Transponder-Zeitmessung samt Zwischenzeiten und Fotos für alle Teilnehmer, ideal für Einsteiger wie für ambitionierte Athleten. Laut DTU werden rund 400 Einzelstarter und 30 Staffeln erwartet. Die Vereinsseite zeigt derzeit noch die 38. Ausgabe vom 30. August 2026; Gebühren und Meldeschluss für 2027 stehen noch nicht fest.",
+  "distances": [
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 25.4,
+      "split": "0,4 km / 20 km / 5 km"
+    }
+  ]
+}

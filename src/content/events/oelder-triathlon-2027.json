@@ -1,0 +1,34 @@
+{
+  "id": "oelder-triathlon-2027",
+  "name": "24. Oelder Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-29",
+    "end": "2027-05-29",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Oelde",
+    "lat": 51.8277,
+    "lng": 8.1469,
+    "region": "Nordrhein-Westfalen"
+  },
+  "websiteUrl": "https://www.volkstriathlon.de",
+  "description": "Der Oelder Triathlon wird am Samstag, den 29. Mai 2027, zum 24. Mal im münsterländischen Oelde ausgetragen und ist im DTU-Veranstaltungskalender eingetragen. Der Volkstriathlon richtet sich an Jedermann und Altersklassenstarter: Auf der Sprintdistanz werden 500 m geschwommen, 20 km Rad gefahren und 5 km gelaufen, außerdem gibt es eine Staffelwertung. Für Einsteiger und Kinder bietet der Veranstalter einen Supersprint mit 200 m Schwimmen, 10 km Radfahren und 1,7 km Laufen an. Gemeldet sind laut DTU rund 400 erwartete Starter auf der Sprintdistanz und etwa 40 im Supersprint. Gebühren, Startzeiten und Meldeschluss sind für 2027 noch nicht veröffentlicht; die Koordinaten zeigen das Stadtzentrum von Oelde.",
+  "distances": [
+    {
+      "name": "Supersprint",
+      "km": 11.9,
+      "split": "0,2 km / 10 km / 1,7 km"
+    },
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 25.5,
+      "split": "0,5 km / 20 km / 5 km"
+    }
+  ]
+}

@@ -1556,3 +1556,15 @@ Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calenda
 ## Lauf 2026-12-05 — 6 DTU-Neuanlagen, 1 Absage
 
 Fokus-Set 20/20 unverändert (DE 13, AT 7). `dtu-calendar-diff.mjs`: 8 MISSING → 6 angelegt (Hofsee Klempau 23.05., Offendorf Ratekau 18.07., Fehmarn 19.09. mit Strecken/Gebühren/Frist/Startzeit von der PALM-Sports-Seite; 44. Leipziger Triathlon 25.07. mit Veranstalterseite; Brettmühlenteich Zschorna 29.05. und 19. Grafschafter Crossduathlon 25.09. nur DTU-Daten). Nicht angelegt: Herrenkoog (Website 403/keine Infos), Die Finals Stuttgart. **ÖTRV-Scan: Ultra Triathlon Bad Radkersburg 2027 abgesagt** (ultratriathlon.at bestätigt, Vollsperre-Auflage) → Datei entfernt, CLAUDE.md-Liste ergänzt. Discovery-Quellen (hdsports/cycloworld/Challenge/IRONMAN) nicht gescannt; Mindestziel 8 nicht erreicht. Build grün (608 Seiten).
+
+## Lauf 2026-12-11 — Kurzlauf: 2 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 4 MISSING → 2 angelegt: Crosstriathlon Kirchzarten/Freiburg 10.04.2027 (Veranstalterseite: Strecken, Höhenmeter, Gebührenstaffel, Limit 55) und 19. Int. X-Duathlon Trier 28.02.2027 (nur DTU-Daten, Gebühr offen). Nicht angelegt: Herrenkoog (keine Infos), Die Finals Stuttgart. ÖTRV-Scan: nur bekannte Absage. Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün (619 Seiten).
+
+## Lauf 2026-12-09 — Kurzlauf: 3 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 5 MISSING → 3 angelegt (32. Fümmelsee-Triathlon Wolfenbüttel 20.06., 15. Schongau Triathlon 01.08., 36. Stadtwerke Halle Triathlon 22.08.; nur DTU-Detailseite, Gebühren/Fristen offen, lat/lng ungefähr). Nicht angelegt: Herrenkoog, Die Finals Stuttgart. Mindestziel 8 nicht erreicht; ÖTRV-Scan und Discovery-Quellen nicht gescannt. Build grün (617 Seiten).
+
+## Lauf 2026-12-07 — 6 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 8 MISSING → 6 angelegt: 7 Türme Triathlon Lübeck (13.06., Ausschreibung Stand 07.12.2026, Anmeldestart 01.01.2027), X-Triathlon Hahnenklee (26.06., 1. Auflage, Gebühren/Limits/Startzeit offiziell), 36. Unterallgäuer Triathlon Ottobeuren (19.06., DTU), mainathlon Eltmann (17.07., DTU; Seite 503), 18. VR-Bank Swim&Run Elmshorn (21.03., DTU), Langenberg Cross-Duathlon Klintum/Leck (27.03., DTU). Nicht angelegt: Herrenkoog (weiter keine Infos), Die Finals Stuttgart. Mindestziel 8 nicht erreicht; ÖTRV-Absage-Scan und Discovery-Quellen nicht gescannt. Build grün (614 Seiten).
