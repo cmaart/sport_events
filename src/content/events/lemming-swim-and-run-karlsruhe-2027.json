@@ -1,0 +1,35 @@
+{
+  "id": "lemming-swim-and-run-karlsruhe-2027",
+  "name": "6. Lemming Swim and Run Karlsruhe",
+  "sport": "triathlon",
+  "categories": [
+    "Aquathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-04-25",
+    "end": "2027-04-25",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Sonnenbad Karlsruhe",
+    "lat": 49.0035,
+    "lng": 8.3665,
+    "region": "Baden-Württemberg"
+  },
+  "websiteUrl": "https://lemming-swim-and-run.de/",
+  "description": "Die Karlsruher Lemminge richten am 25. April 2027 zum sechsten Mal den Lemming Swim and Run am Sonnenbad in Karlsruhe-Mühlburg aus. Geschwommen wird im 50-m-Becken des Bades, gelaufen auf Runden um das Sonnenbad und entlang der Alb. Es gibt zwei Strecken: die kurze mit 400 m Schwimmen und 2,5 km Laufen (eine Laufrunde) und die lange mit 1.000 m Schwimmen und 7,5 km Laufen (drei Laufrunden). Die Anmeldung öffnet laut Veranstalter am 24. Januar, drei Monate vor dem Wettkampf. Die Ausgabe 2026 war die fünfte, damals starteten rund 200 Teilnehmer im offenen Rennen sowie 150 Athleten aus den Ligen. Der DTU-Kalender führt den Termin als Aquathlon im Wettkampfkalender 2027. Startzeiten, Gebühren und Teilnehmerlimit sind noch nicht veröffentlicht.",
+  "distanceKm": 8.5,
+  "distances": [
+    {
+      "name": "Lange Strecke",
+      "km": 8.5,
+      "split": "1,0 km / 7,5 km"
+    },
+    {
+      "name": "Kurze Strecke",
+      "km": 2.9,
+      "split": "0,4 km / 2,5 km"
+    }
+  ]
+}

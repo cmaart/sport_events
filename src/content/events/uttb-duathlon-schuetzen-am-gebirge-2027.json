@@ -1,0 +1,35 @@
+{
+  "id": "uttb-duathlon-schuetzen-am-gebirge-2027",
+  "name": "UTTB Duathlon Schützen am Gebirge",
+  "sport": "triathlon",
+  "categories": [
+    "Duathlon"
+  ],
+  "country": "AT",
+  "dates": {
+    "start": "2027-04-11",
+    "end": "2027-04-11",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Schützen am Gebirge",
+    "lat": 47.9519,
+    "lng": 16.6372,
+    "region": "Burgenland"
+  },
+  "websiteUrl": "https://www.triathlon-austria.at/de/service-termine",
+  "description": "Der Triathlonverein UTTB lädt am 11. April 2027 zum Duathlon nach Schützen am Gebirge im Burgenland. ÖTRV-Kalender und Burgenländischer Triathlonverband führen den Termin, die Sprintdistanz gilt dabei als Landesmeisterschaft im Sprint-Duathlon. Gelaufen und geradelt wird auf flacher Strecke. Der Sprint besteht aus 5 km Laufen, 19 km Rad und 2,5 km Laufen mit Start um 10:00 Uhr, die klassische Distanz aus 10 km Laufen, 38 km Rad und 5 km Laufen mit Start um 13:30 Uhr (Angaben der Ausgabe 2026, für 2027 noch nicht bestätigt). Die Ausgabe 2026 fand am 19. April statt. Eine eigene Veranstalterseite mit Gebühren und Anmeldeschluss war bei der Recherche nicht abrufbar, die Angaben stammen aus den Verbandskalendern.",
+  "distanceKm": 26.5,
+  "distances": [
+    {
+      "name": "Sprint",
+      "km": 26.5,
+      "split": "5 km / 19 km / 2,5 km"
+    },
+    {
+      "name": "Classic",
+      "km": 53,
+      "split": "10 km / 38 km / 5 km"
+    }
+  ]
+}
