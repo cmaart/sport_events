@@ -1,0 +1,20 @@
+{
+  "id": "ahorn-berghotel-swim-run-friedrichroda-2027",
+  "name": "12. AHORN Berghotel Swim & Run Friedrichroda",
+  "sport": "triathlon",
+  "categories": ["Aquathlon"],
+  "country": "DE",
+  "dates": { "start": "2027-02-28", "confirmed": true },
+  "location": { "name": "Friedrichroda", "lat": 50.8588, "lng": 10.5683, "region": "Thüringen" },
+  "websiteUrl": "https://www.triathlon-friedrichroda.de/",
+  "description": "Der 12. Berghotel Swim & Run findet am 28. Februar 2027 am Ahorn Berghotel in Friedrichroda im Thüringer Wald statt, Veranstalter ist Triathlon Friedrichroda. Jedermann und Altersklassen starten über 750 m Schwimmen und 5 km Laufen, als Einzelstarter oder als Staffel, oder über die kurze Strecke mit 400 m Schwimmen und 2,5 km Laufen. Für Schüler B, C und D gibt es kürzere Läufe. Das Teilnehmerlimit liegt bei 150 Startern, ein Team zählt als ein Starter. Online gemeldet wird bis 21.02.2027, danach kostet die Nachmeldung 5 Euro mehr; sie ist bei freien Plätzen auch am Wettkampftag zwischen 8:00 und 9:00 Uhr möglich. Die Zeitnahme erfolgt mit Transponder am Fußgelenk.",
+  "distanceKm": 5.75,
+  "distances": [
+    { "name": "Jedermann/Einzel lang", "km": 5.75, "split": "0,75 km / 5 km" },
+    { "name": "Jedermann/Einzel kurz", "km": 2.9, "split": "0,4 km / 2,5 km" },
+    { "name": "Staffel", "km": 5.75, "split": "0,75 km / 5 km" }
+  ],
+  "entryFee": "Jedermann und Einzel 20 €, Team 30 €, Schüler 15 €; Nachmeldung +5 €",
+  "registrationDeadline": "2027-02-21",
+  "participantLimit": 150
+}

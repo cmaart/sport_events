@@ -1568,3 +1568,11 @@ Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calenda
 ## Lauf 2026-12-07 — 6 DTU-Neuanlagen
 
 Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 8 MISSING → 6 angelegt: 7 Türme Triathlon Lübeck (13.06., Ausschreibung Stand 07.12.2026, Anmeldestart 01.01.2027), X-Triathlon Hahnenklee (26.06., 1. Auflage, Gebühren/Limits/Startzeit offiziell), 36. Unterallgäuer Triathlon Ottobeuren (19.06., DTU), mainathlon Eltmann (17.07., DTU; Seite 503), 18. VR-Bank Swim&Run Elmshorn (21.03., DTU), Langenberg Cross-Duathlon Klintum/Leck (27.03., DTU). Nicht angelegt: Herrenkoog (weiter keine Infos), Die Finals Stuttgart. Mindestziel 8 nicht erreicht; ÖTRV-Absage-Scan und Discovery-Quellen nicht gescannt. Build grün (614 Seiten).
+
+## Lauf 2026-12-15 — Kurzlauf: 2 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 4 MISSING → 2 angelegt: ELE-Triathlon Gladbeck 23.05.2027 (sv13.de bestätigt Termin, Anmeldung seit 15.10.2026; Distanzen aus DTU, Gebühr offen) und Swim & Run Köln 13.06.2027 (swim-run-koeln.de, Fühlinger See; Gebühr offen). Nicht angelegt: Herrenkoog (weiter keine Infos), Die Finals Stuttgart. ÖTRV-Scan und Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün (622 Seiten).
+
+## Lauf 2026-12-13 — Kurzlauf: 1 DTU-Neuanlage
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7). `dtu-calendar-diff.mjs`: 3 MISSING → 1 angelegt: 2. Linden Triathlon Heede (27.06.2027; rwheede.de: Strecken, Gebühren, Frist 15.06., Start 09:30). Nicht angelegt: Herrenkoog, Die Finals Stuttgart. ÖTRV-2027-Scan (Seite 1): nur bekannte Absage Bad Radkersburg; Kandidaten ohne Datei: 1. Wolfurt Duathlon (02.05.), UTTB Duathlon Schützen (11.04.), SUPI TRI Rechnitz (29.05.), Mistelbacher Aquathlon (06.06.), Jogllandloipen Nacht & Winter Triathlon (09.01.), Indoor Triathlon Villach → BACKLOG (Organiser-Seiten prüfen). Mindestziel 8 nicht erreicht; Discovery-Quellen nicht gescannt. Build grün.
