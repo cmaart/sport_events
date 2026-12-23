@@ -1,0 +1,34 @@
+{
+  "id": "schlammschlacht-osterburg-2027",
+  "name": "Schlammschlacht Osterburg",
+  "sport": "triathlon",
+  "categories": [
+    "Duathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-03-06",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Osterburg (Altmark)",
+    "lat": 52.797,
+    "lng": 11.742,
+    "region": "Sachsen-Anhalt"
+  },
+  "websiteUrl": "https://cross-dua.de/",
+  "description": "Die 24. Schlammschlacht Osterburg ist ein Crossduathlon und findet am 6. März 2027 in der Altmark statt, Veranstalter sind die Triathlonfüchse Osterburg. Der Termin steht im Kalender der Deutschen Triathlon Union, die Veranstalterseite zeigt zum Redaktionsstand noch die 23. Ausgabe vom 7. März 2026. Ausgeschrieben sind für Jedermann und Altersklassen eine Kurzdistanz (5,5 km Laufen, 25 km Rad, 3,5 km Laufen) und eine Sprintdistanz (2,5 km, 12 km, 2,5 km), dazu ein Start für Schüler A mit 0,4 km, 2 km und 0,4 km. Laut DTU sind rund 50 Starter auf der Kurzdistanz und 30 im Sprint geplant. Strecken und Teilnehmerzahlen sind Planwerte der DTU, Gebühren und Anmeldung folgen beim Veranstalter.",
+  "distanceKm": 12,
+  "distances": [
+    {
+      "name": "Kurzdistanz",
+      "km": 34,
+      "split": "5,5 km / 25 km / 3,5 km"
+    },
+    {
+      "name": "Sprintdistanz",
+      "km": 17,
+      "split": "2,5 km / 12 km / 2,5 km"
+    }
+  ]
+}
