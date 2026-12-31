@@ -1,0 +1,29 @@
+{
+  "id": "swim-run-stade-2027",
+  "name": "Swim & Run Stade",
+  "sport": "triathlon",
+  "categories": [
+    "Aquathlon"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-22",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Stade",
+    "lat": 53.599,
+    "lng": 9.476,
+    "region": "Niedersachsen"
+  },
+  "websiteUrl": "https://www.stader-schwimmverein.de/",
+  "description": "Der Swim & Run Stade wird am 22. Mai 2027 vom Stader Schwimmverein ausgerichtet. Laut DTU-Veranstaltungskalender besteht der Wettkampf der Altersklassen aus 0,4 km Schwimmen und 4 km Laufen. Daneben gibt es kürzere Läufe für Kinder und Jugendliche. Der Veranstalter rechnet mit etwa 30 Startern in der Jedermann-Wertung.",
+  "distanceKm": 4.4,
+  "distances": [
+    {
+      "name": "Swim & Run (Jedermann)",
+      "km": 4.4,
+      "split": "0,4 km / 4 km"
+    }
+  ]
+}

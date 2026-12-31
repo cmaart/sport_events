@@ -1,0 +1,29 @@
+{
+  "id": "braunschweiger-triathlon-2027",
+  "name": "Braunschweiger Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-05-30",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Braunschweig",
+    "lat": 52.2689,
+    "lng": 10.5268,
+    "region": "Niedersachsen"
+  },
+  "websiteUrl": "http://triathlon-team-bs.de/",
+  "description": "Der Braunschweiger Triathlon findet am 30. Mai 2027 zum 22. Mal statt und wird vom Triathlon Team Braunschweig ausgerichtet. Laut DTU-Veranstaltungskalender steht die Sprintdistanz mit 0,5 km Schwimmen, 20 km Radfahren und 5 km Laufen auf dem Programm, gewertet im Rahmen der Landesliga. Der Veranstalter erwartet rund 512 Teilnehmer. Details zu Startgebühr und Anmeldung nennt die Webseite des Triathlon Teams Braunschweig.",
+  "distanceKm": 25.5,
+  "distances": [
+    {
+      "name": "Sprintdistanz",
+      "km": 25.5,
+      "split": "0,5 km / 20 km / 5 km"
+    }
+  ]
+}

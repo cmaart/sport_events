@@ -1576,3 +1576,24 @@ Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calenda
 ## Lauf 2026-12-13 — Kurzlauf: 1 DTU-Neuanlage
 
 Fokus-Set 20/20 unverändert (DE 13, AT 7). `dtu-calendar-diff.mjs`: 3 MISSING → 1 angelegt: 2. Linden Triathlon Heede (27.06.2027; rwheede.de: Strecken, Gebühren, Frist 15.06., Start 09:30). Nicht angelegt: Herrenkoog, Die Finals Stuttgart. ÖTRV-2027-Scan (Seite 1): nur bekannte Absage Bad Radkersburg; Kandidaten ohne Datei: 1. Wolfurt Duathlon (02.05.), UTTB Duathlon Schützen (11.04.), SUPI TRI Rechnitz (29.05.), Mistelbacher Aquathlon (06.06.), Jogllandloipen Nacht & Winter Triathlon (09.01.), Indoor Triathlon Villach → BACKLOG (Organiser-Seiten prüfen). Mindestziel 8 nicht erreicht; Discovery-Quellen nicht gescannt. Build grün.
+
+## Lauf 2026-12-25 — Kurzlauf: keine Neuanlagen
+DTU-Diff: 2 MISSING (Herrenkoog 24.07., Die Finals Stuttgart = Elite-DM) beide unverändert offen, keine Organiser-Seite. ÖTRV-2027: nur bekannte Absage Bad Radkersburg. Fokus-Set 20/20 unverändert (kept 20). Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün.
+
+## Lauf 2026-12-23 — Kurzlauf: 1 DTU-Neuanlage
+DTU-Diff: 3 MISSING → Schlammschlacht Osterburg angelegt (06.03.2027, Crossduathlon, DTU-Daten); Herrenkoog offen; Finals Stuttgart (Elite-DM) übersprungen. Fokus-Set unverändert (20/20, kept 20).
+
+## Lauf 2026-12-21 — Kurzlauf: 1 DTU-Neuanlage
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7), alle mit Tiefenfeldern. `dtu-calendar-diff.mjs`: 3 MISSING → 12. AHORN Berghotel Swim & Run Friedrichroda 28.02.2027 angelegt (triathlon-friedrichroda.de: Gebühren, Meldeschluss 21.02., Limit 150). Herrenkoog + Die Finals offen; Wolfurt Duathlon ohne Organiser-Seite. ÖTRV- und Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün (629 Seiten).
+
+## Lauf 2026-12-19 — Kurzlauf: 2 Neuanlagen
+
+Fokus-Set 20/20 unverändert (kept 20). DTU-Diff: 3 MISSING → Lemming Swim and Run Karlsruhe 25.04.2027 angelegt (lemming-swim-and-run.de, Anmeldung ab 24.01.); Herrenkoog + Finals offen. ÖTRV-2027: nur bekannte Absage. UTTB Duathlon 11.04.2027 aus Verbandskalendern angelegt. Wolfurt/SUPI TRI/Mistelbach mangels Organiser-Seite im BACKLOG. Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün (628 Seiten).
+
+---
+
+## Lauf 2026-12-17 — Kurzlauf: 4 DTU-Neuanlagen
+
+Fokus-Set 20/20 unverändert (DE 13, AT 7). `dtu-calendar-diff.mjs`: 6 MISSING → 4 angelegt: 29. Neroman Wiesbaden 08.05.2027 (lcolympia.de bestätigt „geplanter Termin", Anmeldung ab 01.02.2027), 24. Oelder Triathlon 29.05.2027, 39. Aischgrund TRIathlon 29.08.2027, naturafit Triathlon Höchstadt 19.09.2027 (alle drei nur DTU-Daten, Vereinsseiten zeigen noch 2026; Gebühren offen, lat/lng Ortsmitte). Nicht angelegt: Herrenkoog, Die Finals Stuttgart. ÖTRV-2027-Scan: nur bekannte Absage Bad Radkersburg. Discovery-Quellen nicht gescannt, Mindestziel 8 nicht erreicht. Build grün (626 Seiten).
+

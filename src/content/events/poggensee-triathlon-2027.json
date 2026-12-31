@@ -1,0 +1,29 @@
+{
+  "id": "poggensee-triathlon-2027",
+  "name": "Poggensee Triathlon",
+  "sport": "triathlon",
+  "categories": [
+    "Sprintdistanz"
+  ],
+  "country": "DE",
+  "dates": {
+    "start": "2027-07-04",
+    "confirmed": true
+  },
+  "location": {
+    "name": "Bad Oldesloe (Poggensee)",
+    "lat": 53.8068,
+    "lng": 10.347,
+    "region": "Schleswig-Holstein"
+  },
+  "websiteUrl": "https://www.spiridon-oldesloe.de/",
+  "description": "Der Poggensee Triathlon in Bad Oldesloe wird am 4. Juli 2027 zum 33. Mal ausgetragen. Veranstalter ist der Verein Spiridon Oldesloe. Laut DTU-Veranstaltungskalender gehen Einzelstarter und Staffeln über 0,5 km Schwimmen, 21 km Radfahren und 5 km Laufen an den Start. Der Veranstalter erwartet rund 120 Einzelstarter und 30 Staffeln.",
+  "distanceKm": 26.5,
+  "distances": [
+    {
+      "name": "Sprintdistanz (Einzel und Staffel)",
+      "km": 26.5,
+      "split": "0,5 km / 21 km / 5 km"
+    }
+  ]
+}
